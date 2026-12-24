@@ -2181,11 +2181,8 @@ ul, ol {
 /* OS #1 — Autora (estrutura) e faixa etária do Apoio Parental */
 .themes-age { font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: 1rem; }
 .section-autora { background-color: var(--color-bg); }
-.autora-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; }
-@media (min-width: 840px) { .autora-grid { grid-template-columns: 320px 1fr; } }
-.autora-cover-slot { aspect-ratio: 3 / 4; border: 2px dashed var(--color-border); border-radius: var(--radius-lg); background-color: var(--color-surface); color: var(--color-text-muted); display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; font-weight: 600; }
-.autora-cover-slot small { font-weight: 400; }
+.autora-grid { max-width: 760px; margin: 0 auto; }
 .autora-heading { font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-text-main); margin: 1.5rem 0 0.75rem; }
 .autora-heading:first-child { margin-top: 0; }
-.autora-buy-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.65rem; padding: 0; }
-.autora-buy-pending { display: inline-block; padding: 0.5rem 1rem; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-full); background-color: var(--color-surface); color: var(--color-text-muted); font-size: 0.875rem; font-weight: 600; }
+
+.blog-card-image { width: calc(100% + 3.5rem); max-width: none; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0; margin: -1.75rem -1.75rem 1.25rem; }
