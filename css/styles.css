@@ -2186,3 +2186,5 @@ ul, ol {
 .autora-heading:first-child { margin-top: 0; }
 
 .blog-card-image { width: calc(100% + 3.5rem); max-width: none; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0; margin: -1.75rem -1.75rem 1.25rem; }
+
+.article-hero-image { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: 1.5rem; }

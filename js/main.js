@@ -13,6 +13,8 @@ const BLOG_POSTS = {
     category: "Apoio Parental & Neurociência",
     title: "Birra não é manipulação: o que a neurociência ensina sobre a raiva infantil",
     readTime: "5 min de leitura",
+    image: "assets/images/blog/quando-procurar-psicoterapia-infantil.jpg",
+    imageAlt: "Criança em momento de reflexão durante brincadeira",
     content: `
       <p>Quantas vezes você já ouviu conselhos como: <em>"Deixa chorar que é manha"</em> ou <em>"Se você ceder agora, ele vai mandar em você para sempre"</em>? Na rotina de pais e mães de crianças de 1 a 6 anos, as explosões emocionais — popularmente chamadas de birras — são fonte constante de angústia, vergonha e esgotamento.</p>
       
@@ -38,6 +40,8 @@ const BLOG_POSTS = {
     category: "Limites e Conexão",
     title: "Como colocar limites firmes sem gritar e sem perder a doçura",
     readTime: "4 min de leitura",
+    image: "assets/images/blog/como-impor-limites-com-afeto.jpg",
+    imageAlt: "Família conversando com afeto sobre limites",
     content: `
       <p>Gritar não ensina respeito; ensina medo. E o medo gera duas respostas na infância: submissão cega ou revolta disfarçada. Mas como estabelecer autoridade de forma saudável quando parece que a criança só ouve se você elevar a voz?</p>
 
@@ -62,6 +66,8 @@ const BLOG_POSTS = {
     category: "Matrescência e Saúde Mental",
     title: "A solidão da matrescência: a culpa que nenhuma mãe deveria carregar",
     readTime: "6 min de leitura",
+    image: "assets/images/blog/maternidade-real-e-psicoterapia-adulta.jpg",
+    imageAlt: "Mãe em momento de cuidado e reflexão",
     content: `
       <p>Assim como a adolescência é a transição da infância para a fase adulta, a <strong>matrescência</strong> é o nascimento da mãe. É um período de profunda convulsão biológica, psicológica e social que dura anos, e não apenas o puerpério imediato.</p>
 
@@ -81,6 +87,8 @@ const BLOG_POSTS = {
     category: "Gestalt-Terapia",
     title: "O poder do \"Aqui e Agora\": o que a Gestalt-Terapia traz para os seus dias",
     readTime: "4 min de leitura",
+    image: "assets/images/blog/apoio-parental-e-gestalt-terapia.jpg",
+    imageAlt: "Família presente e conectada em apoio parental",
     content: `
       <p>A Gestalt-terapia é uma abordagem psicológica humanista e fenomenológica criada por Fritz Perls e Laura Perls. Ao contrário de modelos que buscam rotular as pessoas em categorias rígidas, a Gestalt enxerga o ser humano como um todo indissociável (corpo, mente e emoções) em constante relação com o seu meio.</p>
 
@@ -376,7 +384,9 @@ function initBlogReaderModal() {
     categoryEl.textContent = post.category;
     titleEl.textContent = post.title;
     readTimeEl.textContent = post.readTime;
-    bodyEl.innerHTML = post.content;
+    bodyEl.innerHTML = post.image
+      ? `<img class="article-hero-image" src="${post.image}" alt="${post.imageAlt || ""}" loading="lazy" width="1200" height="800">` + post.content
+      : post.content;
 
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
